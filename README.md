@@ -1,4 +1,4 @@
-# WKND Universal Demo (For AEM Edge Delivery Service)
+# WKND Universal Demo (For AEM Edge Delivery Service for WKND)
 
 **A modern looking WKND experience:**
 - Custom Themes (with and without code)
